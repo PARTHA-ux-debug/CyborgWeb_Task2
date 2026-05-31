@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <title>Notes App</title>
+</head>
+<body class="bg-gray-800 p-6">
+<div class="max-w-3xl mx-auto bg-white p-8 rounded-lg shadow-lg">
+     <h1 class="text-3xl font-bold text-center mb-6">
+      NOTES
+    </h1>
+<input
+      type="text"
+      id="title"
+      placeholder="Enter title"
+      class="w-full border p-3 rounded mb-3"
+    />   
+<textarea
+      id="content"
+      placeholder="Enter note"
+      class="w-full border p-3 rounded mb-3"
+    ></textarea>
+<button
+      id="AddNote"
+      class="bg-blue-500 text-white px-6 py-2 rounded"
+    >
+      Add Note
+    </button>
+    <div id="notesContainer" class="mt-6"></div>
+    <div class="flex justify-between mt-6">
+      <button
+        id="prev"
+        class="bg-gray-500 text-white px-4 py-2 rounded"
+      >
+        Previous
+      </button>  
+    <button
+        id="next"
+        class="bg-gray-500 text-white px-4 py-2 rounded"
+      >
+        Next
+      </button>
+    </div>
+
+  </div>    
+  <script src="script.js"></script>    
+  </body>
+  </html>   
+ 
